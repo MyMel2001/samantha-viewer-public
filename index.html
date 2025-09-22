@@ -125,7 +125,7 @@
 			let isSpeaking = false;
 			let speechUtterance = null;
 			let mouthAnimation = null;
-			let openWebUIEndpoint = 'https://your.openwebui.host'; // replace with your openwebui host
+			let openWebUIEndpoint = 'https://your.openwebui.host/api'; // replace with your openwebui api
 			let apiKey = 'skskskskAnnaOOP'; // replace with your api key
 			let modelName = 'samantha-grok-viewerver'; // replace with your model name
 			
@@ -305,7 +305,7 @@
 
 				try {
 					// Send to OpenAI-compatible API
-					const response = await fetch(`${openWebUIEndpoint}/api/chat/completions`, {
+					const response = await fetch(`${openWebUIEndpoint}/chat/completions`, {
 						method: 'POST',
 						headers: {
 							'Content-Type': 'application/json',
